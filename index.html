@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الوليد للأقمشة | أقمشة تنجيد بالجملة في دمياط</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="top">
+        <a class="brand" href="#home"><span class="logo">W</span> الوليد للأقمشة</a>
+        <nav>
+            <a href="#products">الأقمشة</a>
+            <a href="#types">الأنواع</a>
+            <a href="#order">اطلب كارتة</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1>قماش التنجيد اللي بيخلّي شغلك يتباع</h1>
+            <p>
+                كتان، قطيفة، ومشجرات بتصاميم كتير، بأسعار الجملة لأصحاب معارض الأثاث
+                والورش والمنجدين.
+            </p>
+            <a class="btn" href="#order">اطلب كارتة الأقمشة</a>
+        </section>
+
+        <section id="products">
+            <h2>خطوط الأقمشة</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="swatch linen"></div>
+                    <h3>الكتان</h3>
+                    <p>خامة قوية بنسيج واضح، مناسبة للأنتريهات والكنب اليومي.</p>
+                </article>
+                <article class="card">
+                    <div class="swatch velvet"></div>
+                    <h3>القطيفة</h3>
+                    <p>ملمس ناعم ولمعة راقية، للصالونات والغرف اللي محتاجة شكل فخم.</p>
+                </article>
+                <article class="card">
+                    <div class="swatch floral"></div>
+                    <h3>المشجرات</h3>
+                    <p>تصاميم ورود وزخارف كتير، للكراسي وغرف الاستقبال.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="types">
+            <h2>الأنواع المتاحة</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>الخط</th>
+                            <th>النوع</th>
+                            <th>مناسب لـ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>كتان</td>
+                            <td>المورو</td>
+                            <td>أنتريهات وكنب</td>
+                        </tr>
+                        <tr>
+                            <td>كتان</td>
+                            <td>الموناكو</td>
+                            <td>أنتريهات وكنب</td>
+                        </tr>
+                        <tr>
+                            <td>قطيفة</td>
+                            <td>الفي ان (VN)</td>
+                            <td>صالونات</td>
+                        </tr>
+                        <tr>
+                            <td>قطيفة</td>
+                            <td>الجيرمان</td>
+                            <td>صالونات وركنات</td>
+                        </tr>
+                        <tr>
+                            <td>قطيفة</td>
+                            <td>السينس</td>
+                            <td>صالونات</td>
+                        </tr>
+                        <tr>
+                            <td>مشجرات</td>
+                            <td>تصاميم متعددة</td>
+                            <td>كراسي وغرف استقبال</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="order">
+            <h2>اطلب كارتة الأقمشة</h2>
+            <form action="#" method="post">
+                <label for="name">الاسم</label>
+                <input id="name" name="name" type="text" required />
+
+                <label for="phone">رقم الموبايل</label>
+                <input id="phone" name="phone" type="tel" required />
+
+                <label for="role">أنت</label>
+                <select id="role" name="role">
+                    <option>صاحب معرض أثاث</option>
+                    <option>صاحب ورشة</option>
+                    <option>منجد</option>
+                </select>
+
+                <label for="line">الخط المطلوب</label>
+                <select id="line" name="line">
+                    <option>كتان</option>
+                    <option>قطيفة</option>
+                    <option>مشجرات</option>
+                </select>
+
+                <label for="notes">ملاحظات</label>
+                <textarea id="notes" name="notes" rows="4"></textarea>
+
+                <button class="btn" type="submit">ابعت الطلب</button>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>تواصل معنا</h2>
+            <address>
+                <p>التوفيقية، كفر سعد، دمياط، الطريق الرئيسي</p>
+                <p><a href="tel:01012784036">01012784036</a></p>
+                <p><a href="tel:01028462738">01028462738</a></p>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>ALWALIED TEXTILE &copy; 2026 - الوليد للأقمشة</p>
+    </footer>
+</body>
+
+</html>
